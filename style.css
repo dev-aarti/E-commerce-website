@@ -1,0 +1,557 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  scroll-behavior: smooth;
+  font-family: "Roboto", sans-serif;
+}
+
+:root {
+  --primary: indianred;
+  --secondry: rgba(15, 10, 29, 0.489);
+  --light: #2f3640;
+}
+
+header {
+  width: 100%;
+  height: 100vh;
+}
+
+.nav-1 {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 2px 0px 3px grey;
+  text-align: center;
+}
+
+.nav-1 .left {
+  flex-basis: 50%;
+  letter-spacing: 2px;
+}
+
+.nav-1 .left a {
+  text-decoration: none;
+  color: var(--primary);
+  font-weight: bold;
+  margin: 0 5px;
+}
+
+.nav-1 .right {
+  flex-basis: 50%;
+}
+
+.nav-1 .right i {
+  font-size: 20px;
+  margin: 0px 15px;
+  background-color: var(--primary);
+  color: white;
+  padding: 4px;
+  cursor: pointer;
+  transition: 0.4s ease-in-out;
+}
+
+.nav-1 .right i:hover {
+  transform: rotate(360deg);
+}
+
+.nav-2 {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.nav-2 .nav-2-left,
+.nav-2-center,
+.nav-2-right {
+  flex-basis: 30%;
+  margin: auto;
+  cursor: pointer;
+}
+
+.nav-2 .nav-2-left i {
+  margin-left: 15px;
+}
+
+.nav-2 .nav-2-center h1 {
+  color: var(--primary);
+  font-size: 2rem;
+  letter-spacing: 5px;
+  font-weight: bold;
+}
+
+.nav-2 .nav-2-center h1 span {
+  color: var(--secondry);
+}
+
+.nav-2 .nav-2-center p {
+  color: gray;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.nav-2 .nav-2-right i {
+  margin: 0px 5px;
+}
+
+.nav-3 {
+  width: 100%;
+  height: 70px;
+  line-height: 70px;
+}
+
+.nav-3 ul {
+  list-style: none;
+  text-align: center;
+}
+
+.nav-3 ul li {
+  display: inline-block;
+  width: 150px;
+  position: relative;
+  z-index: 99;
+}
+
+.nav-3 ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  display: block;
+}
+
+.nav-3 ul li a:hover {
+  color: var(--primary);
+}
+
+.nav-3 ul li i {
+  color: var(--primary);
+  margin: 0px 5px;
+}
+
+.nav-3 ul ul {
+  position: absolute;
+  top: 70px;
+  left: 0;
+  display: none;
+}
+
+.nav-3 ul ul li {
+  background-color: white;
+  border-bottom: 1px solid var(--primary);
+  text-align: left;
+  padding-left: 15px;
+}
+
+.nav-3 ul li:hover>ul,
+.nav-3 ul ul li:hover {
+  display: block;
+  background-color: rgb(235, 182, 182);
+}
+
+.feature {
+  width: 100%;
+  height: 60vh;
+  background-image: linear-gradient(to right, rgba(00, 0, 0, 1)1%, rgba(255, 255, 255, 0.2)), url('img/nature-8339115_1280.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  background-repeat: no-repeat;
+}
+
+.feature-text {
+  max-width: 500px;
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 2rem;
+  letter-spacing: 5px;
+  font-family: "Akaya Kanadaka", system-ui;
+}
+
+.feature-text button {
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  background-color: var(--secondry);
+  margin: 20px 0px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.latest {
+  padding: 50px 100px;
+}
+
+.product-intro {
+  text-align: center;
+}
+
+.product-intro h1 {
+  color: var(--primary);
+  letter-spacing: 0.2rem;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.product-intro h1 span {
+  color: var(--secondry);
+}
+
+.product-intro p {
+  color: gray;
+  margin: 15px 0px;
+}
+
+.card-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 4rem 0px;
+  cursor: pointer;
+  flex-wrap: wrap;
+}
+
+.card-container .card {
+  flex-basis: 20%;
+  padding: 0.8rem;
+  position: relative;
+  box-shadow: 2px 2px 10px grey;
+  width: 200px !important;
+}
+
+.card image {
+  width: 100%;
+  overflow: hidden;
+  object-fit: cover;
+}
+
+.card h2 {
+  margin: 10px 0px;
+  font-size: 1.2rem;
+  transition: 0.5s ease-in-out;
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: 0.5s ease-in-out;
+}
+
+.card i {
+  color: goldenrod;
+  margin: 10px 0px;
+}
+
+.card button {
+  color: white;
+  background-color: var(--secondry);
+  border: none;
+  outline: none;
+  padding: 10px 20px;
+  margin: 15px 0px;
+  font-weight: bold;
+}
+
+.card button:hover {
+  background-color: var(--primary);
+  cursor: pointer;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card:hover h2 {
+  color: var(--primary);
+}
+
+.card::before {
+  content: '20% off';
+  width: 25%;
+  height: 25px;
+  line-height: 25px;
+  color: white;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: var(--primary);
+  padding: 0px 4px;
+  transform: rotate(-20deg);
+  z-index: 200;
+}
+
+.trends {
+  padding: 50px 100px;
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.swiper {
+  width: 100%;
+  padding: 100px;
+  margin: 50px;
+}
+
+.swiper-slide {
+  background-position: center;
+  background-size: cover;
+  width: 400px !important;
+  height: 400px !important;
+  overflow: hidden;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+}
+
+footer {
+  background-color: var(--secondry);
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  text-align: center;
+  padding: 2rem
+}
+
+footer div {
+  flex-basis: 30%;
+}
+
+footer h1 {
+  letter-spacing: 0.5rem;
+}
+
+footer h1 span {
+  color: var(--primary);
+}
+
+footer p {
+  font-size: 1rem;
+}
+
+footer i {
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+#sidenav {
+  display: none;
+}
+
+#menubar {
+  display: none;
+}
+
+#closemenu {
+  display: none;
+}
+
+@media only screen and (max-width:769px) {
+
+  #sidenav {
+    display: block;
+  }
+
+  #menubar {
+    display: block;
+    position: absolute;
+    top: 50%;
+    right: 0%;
+    transform: translate(0%, -50%);
+    z-index: 999;
+    background-color: var(--primary);
+    padding: 5px;
+    font-size: 2rem;
+    animation: animate 5s ease infinite;
+  }
+
+  #closemenu {
+    display: block;
+    position: absolute;
+    top: 2%;
+    right: 1%;
+    z-index: 999;
+    color: white;
+    padding: 5px;
+    font-size: 2rem;
+  }
+
+  @keyframes animate {
+    0% {
+      background-color: var(--secondry);
+    }
+
+    100% {
+      background-color: var(--primary);
+    }
+  }
+
+  #sidenav {
+    top: 0;
+    left: 0;
+    width: 0px;
+    height: 100vh;
+    position: absolute;
+    z-index: 200;
+    background-color: var(--light);
+    padding-top: 70p;
+    display: block;
+    overflow: hidden;
+    transition: 0.5s ease-in-out;
+  }
+
+  #sidenav ul {
+    list-style: none;
+    margin-top: 50px;
+  }
+
+  #sidenav ul li {
+    display: block;
+    width: 250px;
+    position: relative;
+    z-index: 99;
+    margin: 10px 20px;
+  }
+
+  #sidenav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    display: block;
+    font-size: 20px;
+    padding: 10px 20px;
+  }
+
+  #sidenav ul li a:hover {
+    color: var(--primary);
+  }
+
+  #sidenav ul li i {
+    color: white;
+    margin: 0px 5px;
+  }
+
+  #sidenav ul ul {
+    position: absolute;
+    top: 50px;
+    left: 0;
+    display: none;
+  }
+
+  #sidenav ul ul li {
+    border-bottom: 1px solid white;
+  }
+
+  #sidenav ul li:hover>ul,
+  #sidenav ul ul li:hover {
+    display: block;
+  }
+
+  .nav-1 {
+    position: relative;
+    z-index: 2;
+    background-color: white;
+  }
+
+  .right i {
+    font-size: 15px;
+    margin: 0px 5px !important;
+  }
+
+  .nav-2 {
+    width: 100%;
+    height: 80px;
+  }
+
+  .nav-2 .nav-2-left i {
+    margin-left: 0px;
+  }
+
+  .nav-2 .nav-2-center h1 {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+  }
+
+
+  .nav-2 .nav-2-center p {
+    font-size: 10px;
+  }
+
+  .nav-2 .nav-2-right i {
+    margin: 0px 5px;
+  }
+
+  .nav-3 {
+    display: none;
+  }
+
+  .feature {
+    background-attachment: fixed;
+  }
+
+  .latest {
+    padding: 0px 50px;
+  }
+
+
+  .product-intro h1 {
+    color: var(--primary);
+    letter-spacing: 0.2rem;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+
+  .product-intro p {
+    color: gray;
+    margin: 15px 0px;
+  }
+
+  .card-container {
+    margin: 0rem 0;
+    padding: 0 3rem;
+  }
+
+  .card-container .card {
+    flex-basis: 100%;
+    margin-top: 15px;
+    text-align: center;
+  }
+
+  .trends {
+    padding: 20px 50px;
+  }
+
+  .swiper-slide {
+    width: 360px !important;
+    height: 360px !important;
+  }
+
+
+  footer div {
+    flex-basis: 50%;
+    margin: 15px 0;
+  }
+
+
+
+}
